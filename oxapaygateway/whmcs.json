@@ -1,0 +1,26 @@
+{
+    "schema": "1.0",
+    "type": "whmcs-gateways",
+    "name": "oxapaygateway",
+    "license": "proprietary",
+    "category": "payments",
+    "description": {
+      "name": "OxaPay",
+      "tagline": "Start accepting crypto payments via OxaPay crypto payment gateway",
+      "long": "OxaPay is a leading crypto payment gateway that enables businesses to accept payments in various cryptocurrencies securely. With OxaPay, merchants can expand their customer base by offering a convenient and efficient payment method that leverages the benefits of blockchain technology."
+    },
+    "logo": {
+      "filename": "logo.png"
+    },
+    "support": {
+      "homepage": "https:\/\/www.OxaPay.com\/",
+      "support_url": "https:\/\/t.me/OxaPay\/",
+      "docs_url": "https:\/\/docs.oxapay.com\/"
+    },
+    "authors": [
+      {
+        "name": "OxaPay.com",
+        "homepage": "https:\/\/www.OxaPay.com\/"
+      }
+    ]
+  }

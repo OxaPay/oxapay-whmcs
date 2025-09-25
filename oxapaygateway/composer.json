@@ -1,0 +1,20 @@
+{
+    "name": "oxapay/whmcs",
+    "description": "oxapay plugin for WHMCS",
+    "type": "library",
+    "require": {
+        "php": ">=5.6"
+    },
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Oxapay\\Whmcs\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "OxaPay"
+        }
+    ],
+    "minimum-stability": "stable"
+}
